@@ -1,0 +1,807 @@
+<!doctype html><html><head><meta charset=utf8><meta name=viewport content="width=device-width,initial-scale=1,viewport-fit=cover"><style>:root{color-scheme:light;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}html{scroll-padding-top:env(safe-area-inset-top,0px)}body{margin:0;padding:0;font:14px -apple-system,BlinkMacSystemFont,sans-serif;background:#fff;color:#000}img{max-width:100%}[hidden]:not([hidden=until-found i]){display:none!important}</style></head><body>
+<title>Privacy Policy</title>
+<meta name="claude:viewport-fit-sides" content="cover">
+
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Sora:wght@400;600;700&display=swap">
+
+<style>
+  /* Layout: single-column document with sticky nav on desktop */
+  :root {
+    --bg: #f8f7f5;
+    --bg-card: #ffffff;
+    --bg-muted: #f0ede8;
+    --fg: #1a1816;
+    --fg-muted: #6b6560;
+    --fg-subtle: #9c9690;
+    --accent: #2a5fad;
+    --accent-light: #dce8f8;
+    --accent-fg: #1d4a8a;
+    --border: #e2ddd8;
+    --safe: #1a7a4a;
+    --safe-bg: #e6f4ed;
+    --warn: #8a4a1d;
+    --warn-bg: #f7ede6;
+    --radius: 10px;
+  }
+
+  @media (prefers-color-scheme: dark) {
+    :root:not([data-theme="light"]) {
+      --bg: #131210;
+      --bg-card: #1e1c19;
+      --bg-muted: #252320;
+      --fg: #f0ece6;
+      --fg-muted: #9c9690;
+      --fg-subtle: #6b6560;
+      --accent: #5a8fd4;
+      --accent-light: #1a2d45;
+      --accent-fg: #89b4e8;
+      --border: #2e2c28;
+      --safe: #3dba77;
+      --safe-bg: #0f2a1c;
+      --warn: #d4855a;
+      --warn-bg: #2a1a0f;
+      color-scheme: dark;
+    }
+  }
+
+  :root[data-theme="dark"] {
+    --bg: #131210;
+    --bg-card: #1e1c19;
+    --bg-muted: #252320;
+    --fg: #f0ece6;
+    --fg-muted: #9c9690;
+    --fg-subtle: #6b6560;
+    --accent: #5a8fd4;
+    --accent-light: #1a2d45;
+    --accent-fg: #89b4e8;
+    --border: #2e2c28;
+    --safe: #3dba77;
+    --safe-bg: #0f2a1c;
+    --warn: #d4855a;
+    --warn-bg: #2a1a0f;
+    color-scheme: dark;
+  }
+
+  *, *::before, *::after { box-sizing: border-box; margin: 0; }
+
+  body {
+    background: var(--bg);
+    color: var(--fg);
+    font-family: 'Inter', system-ui, sans-serif;
+    font-size: 15px;
+    line-height: 1.7;
+    padding-left: max(16px, env(safe-area-inset-left, 0px));
+    padding-right: max(16px, env(safe-area-inset-right, 0px));
+    padding-block: 0;
+  }
+
+  .page-wrap {
+    max-width: 780px;
+    margin: 0 auto;
+    padding-block: 48px 80px;
+  }
+
+  /* Header */
+  .doc-header {
+    margin-bottom: 48px;
+    padding-bottom: 32px;
+    border-bottom: 1px solid var(--border);
+  }
+
+  .app-badge {
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+    background: var(--accent-light);
+    color: var(--accent-fg);
+    font-family: 'Sora', sans-serif;
+    font-size: 12px;
+    font-weight: 600;
+    letter-spacing: 0.06em;
+    text-transform: uppercase;
+    padding: 5px 12px;
+    border-radius: 20px;
+    margin-bottom: 20px;
+  }
+
+  .app-badge svg {
+    width: 14px;
+    height: 14px;
+    flex-shrink: 0;
+  }
+
+  h1 {
+    font-family: 'Sora', sans-serif;
+    font-size: clamp(28px, 5vw, 40px);
+    font-weight: 700;
+    line-height: 1.2;
+    color: var(--fg);
+    text-wrap: balance;
+    margin-bottom: 16px;
+  }
+
+  .doc-meta {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 12px 24px;
+    font-size: 13px;
+    color: var(--fg-muted);
+  }
+
+  .doc-meta span {
+    display: flex;
+    align-items: center;
+    gap: 5px;
+  }
+
+  /* Commitment banner */
+  .commitment-banner {
+    background: var(--safe-bg);
+    border: 1px solid var(--safe);
+    border-radius: var(--radius);
+    padding: 20px 24px;
+    margin-bottom: 40px;
+    display: flex;
+    gap: 16px;
+  }
+
+  .commitment-banner svg {
+    width: 22px;
+    height: 22px;
+    color: var(--safe);
+    flex-shrink: 0;
+    margin-top: 2px;
+  }
+
+  .commitment-banner .banner-title {
+    font-family: 'Sora', sans-serif;
+    font-weight: 600;
+    font-size: 14px;
+    color: var(--safe);
+    margin-bottom: 6px;
+  }
+
+  .commitment-banner p {
+    font-size: 13.5px;
+    color: var(--fg);
+    line-height: 1.6;
+  }
+
+  /* TOC */
+  .toc {
+    background: var(--bg-muted);
+    border-radius: var(--radius);
+    padding: 24px;
+    margin-bottom: 48px;
+  }
+
+  .toc-title {
+    font-family: 'Sora', sans-serif;
+    font-size: 11px;
+    font-weight: 600;
+    letter-spacing: 0.08em;
+    text-transform: uppercase;
+    color: var(--fg-subtle);
+    margin-bottom: 14px;
+  }
+
+  .toc ol {
+    list-style: none;
+    padding: 0;
+    counter-reset: toc;
+    display: flex;
+    flex-direction: column;
+    gap: 6px;
+  }
+
+  .toc li {
+    counter-increment: toc;
+    display: flex;
+    align-items: baseline;
+    gap: 10px;
+    font-size: 13.5px;
+  }
+
+  .toc li::before {
+    content: counter(toc, decimal-leading-zero);
+    font-family: 'Sora', sans-serif;
+    font-size: 11px;
+    font-weight: 600;
+    color: var(--fg-subtle);
+    font-variant-numeric: tabular-nums;
+    min-width: 22px;
+    flex-shrink: 0;
+  }
+
+  .toc a {
+    color: var(--accent);
+    text-decoration: none;
+    line-height: 1.4;
+  }
+
+  .toc a:hover { text-decoration: underline; }
+
+  /* Sections */
+  .section {
+    margin-bottom: 52px;
+    scroll-margin-top: 24px;
+  }
+
+  .section-num {
+    font-family: 'Sora', sans-serif;
+    font-size: 11px;
+    font-weight: 600;
+    letter-spacing: 0.08em;
+    text-transform: uppercase;
+    color: var(--accent);
+    margin-bottom: 10px;
+    display: block;
+  }
+
+  h2 {
+    font-family: 'Sora', sans-serif;
+    font-size: 22px;
+    font-weight: 700;
+    color: var(--fg);
+    text-wrap: balance;
+    margin-bottom: 20px;
+    padding-bottom: 12px;
+    border-bottom: 1px solid var(--border);
+  }
+
+  h3 {
+    font-family: 'Sora', sans-serif;
+    font-size: 15px;
+    font-weight: 600;
+    color: var(--fg);
+    margin-top: 28px;
+    margin-bottom: 10px;
+  }
+
+  p {
+    color: var(--fg);
+    margin-bottom: 14px;
+  }
+
+  p:last-child { margin-bottom: 0; }
+
+  ul, ol {
+    padding-left: 20px;
+    margin-bottom: 14px;
+    display: flex;
+    flex-direction: column;
+    gap: 7px;
+  }
+
+  li { color: var(--fg); }
+
+  /* Callout cards */
+  .callout {
+    border-radius: var(--radius);
+    padding: 18px 20px;
+    margin: 24px 0;
+    display: flex;
+    gap: 14px;
+    font-size: 14px;
+  }
+
+  .callout svg {
+    width: 18px;
+    height: 18px;
+    flex-shrink: 0;
+    margin-top: 2px;
+  }
+
+  .callout.safe {
+    background: var(--safe-bg);
+    border: 1px solid color-mix(in srgb, var(--safe) 40%, transparent);
+    color: var(--fg);
+  }
+
+  .callout.safe svg { color: var(--safe); }
+
+  .callout.warn {
+    background: var(--warn-bg);
+    border: 1px solid color-mix(in srgb, var(--warn) 40%, transparent);
+    color: var(--fg);
+  }
+
+  .callout.warn svg { color: var(--warn); }
+
+  .callout.info {
+    background: var(--accent-light);
+    border: 1px solid color-mix(in srgb, var(--accent) 30%, transparent);
+    color: var(--fg);
+  }
+
+  .callout.info svg { color: var(--accent); }
+
+  /* Data table */
+  .data-table {
+    width: 100%;
+    border-collapse: collapse;
+    margin: 20px 0;
+    font-size: 13.5px;
+  }
+
+  .data-table th {
+    background: var(--bg-muted);
+    text-align: left;
+    padding: 10px 14px;
+    font-family: 'Sora', sans-serif;
+    font-size: 11px;
+    font-weight: 600;
+    letter-spacing: 0.06em;
+    text-transform: uppercase;
+    color: var(--fg-muted);
+    border-bottom: 1px solid var(--border);
+  }
+
+  .data-table td {
+    padding: 11px 14px;
+    border-bottom: 1px solid var(--border);
+    vertical-align: top;
+    color: var(--fg);
+    line-height: 1.5;
+  }
+
+  .data-table tr:last-child td { border-bottom: none; }
+  .data-table td:first-child { font-weight: 500; min-width: 140px; }
+
+  .table-wrap { overflow-x: auto; }
+
+  /* Platform badges */
+  .platform-tags {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px;
+    margin: 16px 0;
+  }
+
+  .tag {
+    display: inline-flex;
+    align-items: center;
+    gap: 5px;
+    padding: 4px 10px;
+    border-radius: 20px;
+    font-size: 12px;
+    font-weight: 500;
+    border: 1px solid var(--border);
+    color: var(--fg-muted);
+  }
+
+  .tag.ios { border-color: color-mix(in srgb, #007aff 50%, transparent); color: #007aff; background: color-mix(in srgb, #007aff 8%, transparent); }
+  .tag.android { border-color: color-mix(in srgb, #3ddc84 50%, transparent); color: #2a9d60; background: color-mix(in srgb, #3ddc84 8%, transparent); }
+
+  @media (prefers-color-scheme: dark) {
+    :root:not([data-theme="light"]) .tag.android { color: #3ddc84; }
+  }
+  :root[data-theme="dark"] .tag.android { color: #3ddc84; }
+
+  /* Contact box */
+  .contact-box {
+    background: var(--bg-card);
+    border: 1px solid var(--border);
+    border-radius: var(--radius);
+    padding: 24px;
+    margin-top: 20px;
+  }
+
+  .contact-box h3 { margin-top: 0; }
+
+  .contact-row {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    padding: 10px 0;
+    border-bottom: 1px solid var(--border);
+    font-size: 14px;
+  }
+
+  .contact-row:last-child { border-bottom: none; padding-bottom: 0; }
+  .contact-row svg { width: 16px; height: 16px; color: var(--fg-muted); flex-shrink: 0; }
+  .contact-label { color: var(--fg-muted); min-width: 60px; font-size: 12px; font-weight: 500; text-transform: uppercase; letter-spacing: 0.05em; }
+  .contact-value { color: var(--fg); }
+
+  /* Footer */
+  .doc-footer {
+    margin-top: 60px;
+    padding-top: 24px;
+    border-top: 1px solid var(--border);
+    font-size: 12.5px;
+    color: var(--fg-subtle);
+    text-align: center;
+    line-height: 1.8;
+  }
+
+  strong { font-weight: 600; color: var(--fg); }
+
+  a { color: var(--accent); }
+
+  @media (max-width: 600px) {
+    .doc-meta { flex-direction: column; gap: 6px; }
+    .commitment-banner { flex-direction: column; gap: 10px; }
+    h2 { font-size: 19px; }
+  }
+</style>
+
+<div class="page-wrap">
+
+  <header class="doc-header">
+    <div class="app-badge">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+        <path d="M12 2a3 3 0 0 0-3 3v7a3 3 0 0 0 6 0V5a3 3 0 0 0-3-3Z"/><path d="M19 10v2a7 7 0 0 1-14 0v-2"/><line x1="12" y1="19" x2="12" y2="22"/>
+      </svg>
+      AI Noise Removal App
+    </div>
+
+    <h1>Privacy Policy</h1>
+
+    <div class="doc-meta">
+      <span>
+        <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="4" width="18" height="18" rx="2" ry="2"/><line x1="16" y1="2" x2="16" y2="6"/><line x1="8" y1="2" x2="8" y2="6"/><line x1="3" y1="10" x2="21" y2="10"/></svg>
+        Effective Date: December 4, 2026
+      </span>
+      <span>
+        <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 16 14"/></svg>
+        Last Updated: December 4, 2026
+      </span>
+    </div>
+
+    <div class="platform-tags" style="margin-top: 14px;">
+      <span class="tag ios">
+        <svg width="11" height="11" viewBox="0 0 24 24" fill="currentColor"><path d="M18.71 19.5c-.83 1.24-1.71 2.45-3.05 2.47-1.34.03-1.77-.79-3.29-.79-1.53 0-2 .77-3.27.82-1.31.05-2.3-1.32-3.14-2.53C4.25 17 2.94 12.45 4.7 9.39c.87-1.52 2.43-2.48 4.12-2.51 1.28-.02 2.5.87 3.29.87.78 0 2.26-1.07 3.8-.91.65.03 2.47.26 3.64 1.98-.09.06-2.17 1.28-2.15 3.81.03 3.02 2.65 4.03 2.68 4.04-.03.07-.42 1.44-1.38 2.83M13 3.5c.73-.83 1.94-1.46 2.94-1.5.13 1.17-.34 2.35-1.04 3.19-.69.85-1.83 1.51-2.95 1.42-.15-1.15.41-2.35 1.05-3.11z"/></svg>
+        iOS
+      </span>
+      <span class="tag android">
+        <svg width="11" height="11" viewBox="0 0 24 24" fill="currentColor"><path d="M17.523 15.341a1 1 0 1 1-2 0 1 1 0 0 1 2 0zm-9 0a1 1 0 1 1-2 0 1 1 0 0 1 2 0zM4.5 9h15l-1.5 9H6L4.5 9zm-.75-2.5L2 2H0V0h3l.75 4H21v2H3.75z"/></svg>
+        Android
+      </span>
+    </div>
+  </header>
+
+  <div class="commitment-banner">
+    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+      <path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/>
+    </svg>
+    <div>
+      <div class="banner-title">Our Core Commitment to You</div>
+      <p>We do not store, sell, or share your audio or video content. Files you process through our app are used only to perform noise removal and are deleted immediately after. Your media is yours — we have no interest in it beyond helping you clean it up.</p>
+    </div>
+  </div>
+
+  <nav class="toc" aria-label="Table of contents">
+    <div class="toc-title">Contents</div>
+    <ol>
+      <li><a href="#s1">Who We Are</a></li>
+      <li><a href="#s2">What This Policy Covers</a></li>
+      <li><a href="#s3">Data We Collect</a></li>
+      <li><a href="#s4">How We Handle Your Audio &amp; Video</a></li>
+      <li><a href="#s5">AI Processing and Your Media</a></li>
+      <li><a href="#s6">How We Use Your Data</a></li>
+      <li><a href="#s7">Data Sharing and Third Parties</a></li>
+      <li><a href="#s8">Data Retention</a></li>
+      <li><a href="#s9">Your Rights and Choices</a></li>
+      <li><a href="#s10">Children's Privacy</a></li>
+      <li><a href="#s11">Security</a></li>
+      <li><a href="#s12">International Transfers</a></li>
+      <li><a href="#s13">Platform-Specific Notices</a></li>
+      <li><a href="#s14">Changes to This Policy</a></li>
+      <li><a href="#s15">Contact Us</a></li>
+    </ol>
+  </nav>
+
+  <!-- 1 -->
+  <section class="section" id="s1">
+    <span class="section-num">01</span>
+    <h2>Who We Are</h2>
+    <p>This Privacy Policy is published by <strong>[Your Company Name]</strong> ("we," "us," or "our"), the developer of the AI-powered noise removal application available on iOS and Android (the "App"). We are committed to protecting your personal information and being transparent about how we handle it.</p>
+    <p>By downloading, installing, or using the App, you agree to the terms of this Privacy Policy. If you do not agree, please do not use the App.</p>
+  </section>
+
+  <!-- 2 -->
+  <section class="section" id="s2">
+    <span class="section-num">02</span>
+    <h2>What This Policy Covers</h2>
+    <p>This policy covers information collected when you use our App to remove background noise from audio and video files using artificial intelligence. It describes:</p>
+    <ul>
+      <li>What data we collect and why</li>
+      <li>Exactly how your audio and video files are handled during processing</li>
+      <li>Your rights over your personal information</li>
+      <li>How we keep your data secure</li>
+    </ul>
+    <p>This policy applies to our iOS and Android apps and any associated services used to deliver the noise-removal function.</p>
+  </section>
+
+  <!-- 3 -->
+  <section class="section" id="s3">
+    <span class="section-num">03</span>
+    <h2>Data We Collect</h2>
+
+    <h3>Information You Provide</h3>
+    <div class="table-wrap">
+      <table class="data-table">
+        <thead>
+          <tr><th>Data Type</th><th>Purpose</th><th>Required?</th></tr>
+        </thead>
+        <tbody>
+          <tr><td>Account email</td><td>Account creation, authentication, transactional messages</td><td>Yes (if account required)</td></tr>
+          <tr><td>Display name</td><td>Personalising your in-app experience</td><td>Optional</td></tr>
+          <tr><td>Payment information</td><td>Processed securely through Apple / Google payment infrastructure; we do not receive or store card details</td><td>If purchasing</td></tr>
+          <tr><td>Audio &amp; video files</td><td>Sole purpose: AI noise removal processing — see Section 4</td><td>To use core feature</td></tr>
+        </tbody>
+      </table>
+    </div>
+
+    <h3>Information Collected Automatically</h3>
+    <div class="table-wrap">
+      <table class="data-table">
+        <thead>
+          <tr><th>Data Type</th><th>Purpose</th></tr>
+        </thead>
+        <tbody>
+          <tr><td>Device type, OS version</td><td>Compatibility and debugging</td></tr>
+          <tr><td>App version</td><td>Support and crash resolution</td></tr>
+          <tr><td>Crash logs and error reports</td><td>Bug fixing and stability improvements</td></tr>
+          <tr><td>Feature usage patterns (anonymised)</td><td>Understanding which features are used to improve the product</td></tr>
+          <tr><td>IP address</td><td>Fraud prevention, regional compliance (not stored beyond session)</td></tr>
+        </tbody>
+      </table>
+    </div>
+
+    <div class="callout info">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><line x1="12" y1="8" x2="12" y2="12"/><line x1="12" y1="16" x2="12.01" y2="16"/></svg>
+      <div>We do <strong>not</strong> collect your name, gender, age, browsing history, contacts, location, or any biometric identifiers unless you voluntarily provide them for support purposes.</div>
+    </div>
+  </section>
+
+  <!-- 4 -->
+  <section class="section" id="s4">
+    <span class="section-num">04</span>
+    <h2>How We Handle Your Audio &amp; Video</h2>
+
+    <div class="callout safe">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></svg>
+      <div><strong>We do not keep your audio or video files.</strong> Period. Files are uploaded to our servers only for the duration of processing and are permanently deleted immediately after the processed file is returned to you.</div>
+    </div>
+
+    <p>Here is exactly what happens when you submit a file for noise removal:</p>
+
+    <ol>
+      <li><strong>Upload</strong> — Your file is transmitted to our servers over an encrypted (TLS) connection.</li>
+      <li><strong>Processing</strong> — Our AI model performs noise removal on the file in an isolated, secure environment.</li>
+      <li><strong>Delivery</strong> — The processed file is returned to your device.</li>
+      <li><strong>Deletion</strong> — Both the original uploaded file and the processed output are <strong>permanently deleted from our servers</strong> immediately upon delivery. No copies, backups, or logs of the content are retained.</li>
+    </ol>
+
+    <h3>What We Do Not Do with Your Audio &amp; Video</h3>
+    <ul>
+      <li>We do <strong>not</strong> store your audio or video files after processing is complete.</li>
+      <li>We do <strong>not</strong> listen to, watch, transcribe, or manually review your media content.</li>
+      <li>We do <strong>not</strong> sell, licence, share, or transfer your media to any third party.</li>
+      <li>We do <strong>not</strong> use your audio or video to train, fine-tune, or evaluate any AI model — now or in the future, unless you are separately notified and give explicit consent (see Section 5).</li>
+      <li>We do <strong>not</strong> index or extract metadata (speakers, keywords, topics) from your media files.</li>
+    </ul>
+  </section>
+
+  <!-- 5 -->
+  <section class="section" id="s5">
+    <span class="section-num">05</span>
+    <h2>AI Processing and Your Media</h2>
+
+    <h3>Current State</h3>
+    <p>Our AI noise-removal models were built and trained before your use of this App. <strong>Your audio and video files are not used to train, improve, or evaluate any AI or machine-learning model.</strong> The AI processes your file as an input and produces an output — nothing more. Your content does not become part of any training dataset.</p>
+
+    <h3>Future Changes — Our Commitment to Notify You</h3>
+    <div class="callout warn">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M10.29 3.86L1.82 18a2 2 0 0 0 1.71 3h16.94a2 2 0 0 0 1.71-3L13.71 3.86a2 2 0 0 0-3.42 0z"/><line x1="12" y1="9" x2="12" y2="13"/><line x1="12" y1="17" x2="12.01" y2="17"/></svg>
+      <div>
+        <strong>If we ever consider using user audio or video to train AI models, we will:</strong>
+        <ul style="margin-top: 10px; margin-bottom: 0;">
+          <li>Notify you clearly, in advance, through the App and by email (if you have an account)</li>
+          <li>Explain precisely what data would be used and for what purpose</li>
+          <li>Obtain your explicit, informed, opt-in consent before any such use begins</li>
+          <li>Provide a simple way to decline without losing access to the App</li>
+          <li>Update this Privacy Policy with full details at least 30 days before any change takes effect</li>
+        </ul>
+      </div>
+    </div>
+
+    <p>We will never retroactively use files you have already processed to train AI models without your separate, explicit consent.</p>
+  </section>
+
+  <!-- 6 -->
+  <section class="section" id="s6">
+    <span class="section-num">06</span>
+    <h2>How We Use Your Data</h2>
+    <p>We use the account and usage data we collect (not your media content) for the following purposes:</p>
+    <ul>
+      <li><strong>Providing the service</strong> — Processing your requests, managing your account, and delivering the noise-removed output.</li>
+      <li><strong>App performance and stability</strong> — Using crash reports and error logs to identify and fix bugs.</li>
+      <li><strong>Customer support</strong> — Responding to your enquiries, troubleshooting issues.</li>
+      <li><strong>Security and fraud prevention</strong> — Detecting abuse, protecting user accounts, and maintaining platform integrity.</li>
+      <li><strong>Legal compliance</strong> — Meeting obligations under applicable laws and regulations.</li>
+      <li><strong>Product improvement</strong> — Analysing anonymised, aggregated usage patterns (e.g., how often a feature is used) to inform product decisions. This data cannot identify you.</li>
+    </ul>
+
+    <p>We do <strong>not</strong> use your data for targeted advertising, profiling, or selling to data brokers.</p>
+  </section>
+
+  <!-- 7 -->
+  <section class="section" id="s7">
+    <span class="section-num">07</span>
+    <h2>Data Sharing and Third Parties</h2>
+    <p>We do not sell your personal information. We share limited data with third parties only as described below:</p>
+
+    <div class="table-wrap">
+      <table class="data-table">
+        <thead>
+          <tr><th>Third Party Category</th><th>Purpose</th><th>Data Shared</th></tr>
+        </thead>
+        <tbody>
+          <tr><td>Cloud hosting provider</td><td>Secure server infrastructure for file processing</td><td>Encrypted file content (in transit only; not retained by provider)</td></tr>
+          <tr><td>Crash reporting service</td><td>Identifying and fixing bugs</td><td>Anonymised crash logs, device info, app version</td></tr>
+          <tr><td>Payment processors (Apple / Google)</td><td>Subscription and purchase management</td><td>Transaction identifiers only; card data never touches our servers</td></tr>
+          <tr><td>Analytics provider (optional)</td><td>Anonymised usage statistics</td><td>Non-identifiable event data only</td></tr>
+          <tr><td>Legal or regulatory bodies</td><td>Compliance with valid legal process</td><td>Only what is legally required; we will notify you if permitted</td></tr>
+        </tbody>
+      </table>
+    </div>
+
+    <p>All third-party service providers are bound by data-processing agreements and are prohibited from using your data for their own purposes.</p>
+  </section>
+
+  <!-- 8 -->
+  <section class="section" id="s8">
+    <span class="section-num">08</span>
+    <h2>Data Retention</h2>
+
+    <div class="table-wrap">
+      <table class="data-table">
+        <thead>
+          <tr><th>Data Type</th><th>Retention Period</th></tr>
+        </thead>
+        <tbody>
+          <tr><td>Audio &amp; video files (uploaded)</td><td><strong>Deleted immediately</strong> after processing and delivery</td></tr>
+          <tr><td>Processed output files</td><td><strong>Deleted immediately</strong> after delivery to your device</td></tr>
+          <tr><td>Account information</td><td>Retained while your account is active; deleted within 30 days of account closure</td></tr>
+          <tr><td>Crash logs and error reports</td><td>Up to 90 days (anonymised thereafter)</td></tr>
+          <tr><td>Anonymised usage analytics</td><td>Up to 24 months in aggregated, non-identifiable form</td></tr>
+          <tr><td>Billing records</td><td>As required by applicable tax and accounting law (typically 7 years)</td></tr>
+        </tbody>
+      </table>
+    </div>
+  </section>
+
+  <!-- 9 -->
+  <section class="section" id="s9">
+    <span class="section-num">09</span>
+    <h2>Your Rights and Choices</h2>
+    <p>Depending on where you live, you may have the following rights regarding your personal data:</p>
+    <ul>
+      <li><strong>Access</strong> — Request a copy of the personal data we hold about you.</li>
+      <li><strong>Correction</strong> — Ask us to correct inaccurate or incomplete information.</li>
+      <li><strong>Deletion</strong> — Ask us to delete your personal data (the "right to be forgotten"), subject to legal obligations.</li>
+      <li><strong>Portability</strong> — Receive your personal data in a structured, machine-readable format.</li>
+      <li><strong>Objection</strong> — Object to certain processing activities, including analytics.</li>
+      <li><strong>Withdrawal of consent</strong> — Where processing is based on consent, withdraw it at any time without affecting prior processing.</li>
+      <li><strong>Opt out of analytics</strong> — Disable non-essential analytics collection from the App's settings menu.</li>
+    </ul>
+
+    <p>To exercise any right, contact us at the address in Section 15. We will respond within <strong>30 days</strong> (or as required by applicable law). We may need to verify your identity before fulfilling a request.</p>
+
+    <h3>Residents of Specific Regions</h3>
+    <ul>
+      <li><strong>EEA / UK (GDPR / UK GDPR)</strong> — You have the rights listed above and may lodge a complaint with your local data-protection authority.</li>
+      <li><strong>California (CCPA / CPRA)</strong> — You have the right to know, delete, correct, and opt out of the sale or sharing of personal information. We do not sell personal information. To submit a verifiable consumer request, contact us below.</li>
+      <li><strong>India (DPDP Act 2023)</strong> — You have the right to access, correct, and erase your personal data, and to nominate a representative for exercising these rights.</li>
+      <li><strong>Other jurisdictions</strong> — We comply with applicable local privacy laws. Contact us with any questions specific to your region.</li>
+    </ul>
+  </section>
+
+  <!-- 10 -->
+  <section class="section" id="s10">
+    <span class="section-num">10</span>
+    <h2>Children's Privacy</h2>
+    <p>The App is not directed to children under the age of 13 (or 16 in the EEA/UK). We do not knowingly collect personal information from children. If you are a parent or guardian and believe your child has provided us with personal information, please contact us immediately at the address in Section 15, and we will delete that information promptly.</p>
+  </section>
+
+  <!-- 11 -->
+  <section class="section" id="s11">
+    <span class="section-num">11</span>
+    <h2>Security</h2>
+    <p>We implement industry-standard technical and organisational safeguards to protect your data, including:</p>
+    <ul>
+      <li><strong>TLS encryption</strong> for all data in transit between your device and our servers</li>
+      <li><strong>AES-256 encryption</strong> for any data stored at rest</li>
+      <li><strong>Isolated processing environments</strong> so your files are handled in sandboxed infrastructure with no persistent storage</li>
+      <li><strong>Access controls</strong> ensuring only authorised personnel can access operational systems, with no ability to access file contents</li>
+      <li><strong>Regular security audits</strong> and vulnerability assessments</li>
+    </ul>
+
+    <p>No method of transmission or storage is 100% secure. If you become aware of a security concern relating to our App, please report it to our security contact listed in Section 15.</p>
+  </section>
+
+  <!-- 12 -->
+  <section class="section" id="s12">
+    <span class="section-num">12</span>
+    <h2>International Data Transfers</h2>
+    <p>We operate globally. If you are located outside the country where our servers are based, your data (account data, not your media files) may be transferred and processed internationally. Where required, we rely on lawful transfer mechanisms such as Standard Contractual Clauses (SCCs) for transfers from the EEA or UK, or equivalent protections as required by local law.</p>
+    <p>Your audio and video files are processed on servers in <strong>[specify region, e.g., the European Union / United States]</strong> and are not transferred internationally.</p>
+  </section>
+
+  <!-- 13 -->
+  <section class="section" id="s13">
+    <span class="section-num">13</span>
+    <h2>Platform-Specific Notices</h2>
+
+    <h3>iOS (Apple App Store)</h3>
+    <ul>
+      <li>We request access to your <strong>microphone and/or photo library</strong> only to allow you to select files for processing. You can revoke these permissions at any time in your iPhone settings.</li>
+      <li>Subscription management and billing are handled by Apple. You can manage or cancel subscriptions through your Apple ID account settings.</li>
+      <li>We comply with Apple's App Store Review Guidelines and Apple's requirements under the iOS privacy manifest.</li>
+      <li>If you use Sign in with Apple, we receive only the information you authorise — typically an email address (which Apple may relay anonymously) and a name. We do not receive your Apple ID credentials.</li>
+    </ul>
+
+    <h3>Android (Google Play Store)</h3>
+    <ul>
+      <li>We request access to <strong>storage permissions</strong> only to allow you to browse and select files. On Android 13 and above, we use granular media permissions (READ_MEDIA_AUDIO, READ_MEDIA_VIDEO) rather than broad storage access.</li>
+      <li>Subscription management and billing are handled by Google Play. You can manage or cancel subscriptions through your Google Play account.</li>
+      <li>We comply with Google Play's Developer Programme Policies, including the Data Safety section. Our Data Safety form in the Play Store is consistent with this policy.</li>
+      <li>We do not use Google Advertising ID (GAID) for advertising tracking.</li>
+    </ul>
+  </section>
+
+  <!-- 14 -->
+  <section class="section" id="s14">
+    <span class="section-num">14</span>
+    <h2>Changes to This Policy</h2>
+    <p>We may update this Privacy Policy from time to time. When we do:</p>
+    <ul>
+      <li>We will update the "Last Updated" date at the top of this page.</li>
+      <li>For <strong>minor changes</strong> (clarifications, corrections), we will post the updated policy in the App.</li>
+      <li>For <strong>material changes</strong> — especially any change to how we handle your audio or video files, or any introduction of AI training use — we will notify you prominently within the App and by email at least <strong>30 days before</strong> the change takes effect, and we will seek fresh consent where required.</li>
+    </ul>
+    <p>Your continued use of the App after a notified change constitutes acceptance of the updated policy.</p>
+  </section>
+
+  <!-- 15 -->
+  <section class="section" id="s15">
+    <span class="section-num">15</span>
+    <h2>Contact Us</h2>
+    <p>If you have questions, concerns, or requests relating to this Privacy Policy or how we handle your data, please reach out:</p>
+
+    <div class="contact-box">
+      <h3>[Your Company Name] — Privacy Team</h3>
+      <div class="contact-row">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/><polyline points="22,6 12,13 2,6"/></svg>
+        <span class="contact-label">Email</span>
+        <span class="contact-value">privacy@[yourdomain].com</span>
+      </div>
+      <div class="contact-row">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg>
+        <span class="contact-label">Post</span>
+        <span class="contact-value">[Your Registered Company Address]</span>
+      </div>
+      <div class="contact-row">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 16 14"/></svg>
+        <span class="contact-label">Response</span>
+        <span class="contact-value">We aim to respond within 30 days</span>
+      </div>
+    </div>
+
+    <div class="callout info" style="margin-top: 20px;">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><line x1="12" y1="8" x2="12" y2="12"/><line x1="12" y1="16" x2="12.01" y2="16"/></svg>
+      <div>If you are located in the EEA or UK, you also have the right to lodge a complaint with your local data protection authority — such as the ICO (UK), the CNIL (France), or the equivalent body in your country — if you believe we have not addressed your concern adequately.</div>
+    </div>
+  </section>
+
+  <footer class="doc-footer">
+    <p>© 2026 [Your Company Name]. All rights reserved.</p>
+    <p style="margin-top: 6px;">This Privacy Policy applies to the AI Noise Removal App on iOS and Android.</p>
+    <p style="margin-top: 6px; font-size: 11.5px;">Placeholder text in <strong>[brackets]</strong> must be replaced before publication.</p>
+  </footer>
+
+</div>
+
+</body></html>
